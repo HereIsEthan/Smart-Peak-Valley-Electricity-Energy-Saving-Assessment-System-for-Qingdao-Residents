@@ -1,0 +1,1393 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>
+青岛居民智慧峰谷电评估系统
+</title>
+
+
+<link rel="stylesheet" href="style.css">
+
+
+</head>
+
+
+<body>
+
+
+<header>
+
+<h1>
+⚡ 青岛居民智慧峰谷电智能评估系统
+</h1>
+
+
+<p>
+家庭用电模拟 · 峰谷电费用对比 · 智能节能建议
+</p>
+
+
+</header>
+
+
+
+
+
+<!-- ==========================
+青岛电价展示
+========================== -->
+
+
+<section class="price-section">
+
+
+<h2>
+青岛居民电价标准
+</h2>
+
+
+<p class="tip">
+
+以下价格按照青岛居民“一户一表”用户峰谷分时电价标准展示。
+系统将根据家庭情况模拟计算。
+
+</p>
+
+
+
+<h3>
+普通居民阶梯电价
+</h3>
+
+
+
+<table>
+
+
+<tr>
+
+<th>
+档位
+</th>
+
+<th>
+年度用电量
+</th>
+
+<th>
+电价
+</th>
+
+</tr>
+
+
+
+<tr>
+
+<td>
+第一档
+</td>
+
+<td>
+≤2520度
+</td>
+
+<td>
+0.5469元/度
+</td>
+
+
+</tr>
+
+
+
+
+<tr>
+
+<td>
+第二档
+</td>
+
+<td>
+2520-4800度
+</td>
+
+<td>
+0.5969元/度
+</td>
+
+
+</tr>
+
+
+
+
+
+<tr>
+
+<td>
+第三档
+</td>
+
+<td>
+＞4800度
+</td>
+
+<td>
+0.8469元/度
+</td>
+
+
+</tr>
+
+
+</table>
+
+
+
+
+
+
+
+<h3>
+峰谷分时电价（非采暖期）
+</h3>
+
+
+
+<table>
+
+
+<tr>
+
+<th>
+时间类型
+</th>
+
+<th>
+时间
+</th>
+
+<th>
+第一档
+</th>
+
+<th>
+第二档
+</th>
+
+<th>
+第三档
+</th>
+
+
+</tr>
+
+
+
+<tr>
+
+<td>
+峰电
+</td>
+
+<td>
+8:00-22:00
+</td>
+
+<td>
+0.5769
+</td>
+
+<td>
+0.6269
+</td>
+
+<td>
+0.8769
+</td>
+
+</tr>
+
+
+
+
+<tr>
+
+<td>
+谷电
+</td>
+
+<td>
+22:00-次日8:00
+</td>
+
+<td>
+0.3769
+</td>
+
+<td>
+0.4269
+</td>
+
+<td>
+0.6769
+</td>
+
+</tr>
+
+
+
+</table>
+
+
+
+
+
+
+
+
+<h3>
+峰谷分时电价（采暖期）
+</h3>
+
+
+
+
+<table>
+
+
+<tr>
+
+<th>
+时间类型
+</th>
+
+<th>
+时间
+</th>
+
+<th>
+第一档
+</th>
+
+<th>
+第二档
+</th>
+
+<th>
+第三档
+</th>
+
+
+</tr>
+
+
+
+
+<tr>
+
+<td>
+峰电
+</td>
+
+<td>
+8:00-20:00
+</td>
+
+<td>
+0.5769
+</td>
+
+<td>
+0.6269
+</td>
+
+<td>
+0.8769
+</td>
+
+</tr>
+
+
+
+
+
+<tr>
+
+<td>
+谷电
+</td>
+
+<td>
+20:00-次日8:00
+</td>
+
+<td>
+0.3469
+</td>
+
+<td>
+0.3969
+</td>
+
+<td>
+0.6469
+</td>
+
+
+</tr>
+
+
+
+</table>
+
+
+
+
+</section>
+
+
+
+
+
+
+
+<section class="notice">
+
+
+<h3>
+系统说明
+</h3>
+
+
+<p>
+
+本系统不要求用户输入复杂电器参数，
+通过家庭面积、人口、电器类型、使用习惯等信息，
+自动模拟家庭耗电情况。
+
+</p>
+
+
+<p>
+
+由于不同品牌、电器能效等级和使用环境不同，
+计算结果存在一定误差，仅作为办理峰谷电参考。
+
+</p>
+
+
+</section>
+
+
+
+
+
+
+
+
+<form id="powerForm">
+
+
+
+<!-- ==========================
+第一部分 家庭基础信息
+========================== -->
+
+
+<h2>
+一、家庭基础信息
+</h2>
+
+
+
+
+<div class="question">
+
+
+<label>
+1. 房屋面积
+</label>
+
+
+<select id="area">
+
+
+<option value="small">
+60㎡以下
+</option>
+
+
+<option value="medium">
+60-90㎡
+</option>
+
+
+<option value="large">
+90-120㎡
+</option>
+
+
+<option value="big">
+120-160㎡
+</option>
+
+
+<option value="huge">
+160㎡以上
+</option>
+
+
+</select>
+
+
+</div>
+
+
+
+
+
+<div class="question">
+
+
+<label>
+2. 家庭常住人口
+</label>
+
+
+<select id="people">
+
+
+<option value="one">
+1人
+</option>
+
+
+<option value="two">
+2人
+</option>
+
+
+<option value="three">
+3人
+</option>
+
+
+<option value="four">
+4人
+</option>
+
+
+<option value="many">
+5人以上
+</option>
+
+
+</select>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="question">
+
+
+<label>
+3. 工作日家庭居住情况
+</label>
+
+
+<select id="stay">
+
+
+<option value="out">
+
+白天工作外出，晚上回家
+
+</option>
+
+
+<option value="half">
+
+下午开始有人在家
+
+</option>
+
+
+<option value="all">
+
+全天有人居住
+
+</option>
+
+
+</select>
+
+
+</div>
+
+
+
+
+
+
+<!-- ==========================
+第二部分 大型家电
+========================== -->
+
+
+
+<h2>
+二、主要大型电器
+</h2>
+
+
+
+<div class="question">
+
+
+<label>
+4. 家庭冰箱类型
+</label>
+
+
+<select id="fridge">
+
+
+<option value="none">
+无冰箱
+</option>
+
+
+<option value="single">
+单门冰箱（150L以内）
+</option>
+
+
+<option value="double">
+双门冰箱（150-300L）
+</option>
+
+
+<option value="three">
+三门冰箱（300-450L）
+</option>
+
+
+<option value="side">
+对开门冰箱（450-600L）
+</option>
+
+
+<option value="four">
+四门冰箱（600L以上）
+</option>
+
+
+</select>
+
+
+</div>
+
+
+
+
+
+<div class="question">
+
+
+<label>
+5. 家庭空调类型
+</label>
+
+
+<select id="air">
+
+
+<option value="none">
+无空调
+</option>
+
+
+<option value="one">
+1匹挂机
+</option>
+
+
+<option value="onehalf">
+1.5匹挂机
+</option>
+
+
+<option value="two">
+2匹柜机
+</option>
+
+
+<option value="three">
+3匹柜机
+</option>
+
+
+<option value="central">
+中央空调
+</option>
+
+
+</select>
+
+
+</div>
+
+<!-- ==========================
+空调使用时间
+========================== -->
+
+
+<div class="question">
+
+
+<label>
+6. 夏季空调平均每天使用时间
+</label>
+
+
+<select id="airTime">
+
+
+<option value="none">
+不开空调
+</option>
+
+
+<option value="short">
+1-3小时
+</option>
+
+
+<option value="medium">
+3-6小时
+</option>
+
+
+<option value="long">
+6小时以上
+</option>
+
+
+</select>
+
+
+</div>
+
+
+
+
+
+
+<!-- ==========================
+洗衣设备
+========================== -->
+
+
+<div class="question">
+
+
+<label>
+7. 家庭洗衣设备类型
+</label>
+
+
+<select id="washer">
+
+
+<option value="none">
+无洗衣机
+</option>
+
+
+<option value="wave">
+波轮洗衣机
+</option>
+
+
+<option value="roller">
+滚筒洗衣机
+</option>
+
+
+<option value="combo">
+洗烘一体机
+</option>
+
+
+<option value="dryer">
+洗衣机+独立烘干机
+</option>
+
+
+</select>
+
+
+</div>
+
+
+
+
+
+<div class="question">
+
+
+<label>
+8. 每周洗衣频率
+</label>
+
+
+<select id="washFrequency">
+
+
+<option value="low">
+每周1-2次
+</option>
+
+
+<option value="middle">
+每周3-5次
+</option>
+
+
+<option value="high">
+几乎每天
+</option>
+
+
+</select>
+
+
+</div>
+
+
+
+
+
+
+
+<!-- ==========================
+热水设备
+========================== -->
+
+
+<div class="question">
+
+
+<label>
+9. 家庭热水方式
+</label>
+
+
+<select id="water">
+
+
+<option value="gas">
+燃气热水器
+</option>
+
+
+<option value="electric">
+电热水器
+</option>
+
+
+<option value="air">
+空气能热水器
+</option>
+
+
+<option value="central">
+集中供热水
+</option>
+
+
+</select>
+
+
+</div>
+
+
+
+
+
+<div class="question">
+
+
+<label>
+10. 热水设备主要使用时间
+</label>
+
+
+<select id="waterTime">
+
+
+<option value="day">
+白天
+</option>
+
+
+<option value="peak">
+晚上20点以前
+</option>
+
+
+<option value="valley">
+谷电时间运行
+</option>
+
+
+</select>
+
+
+</div>
+
+
+
+
+
+
+
+
+<!-- ==========================
+厨房设备
+========================== -->
+
+
+<h2>
+三、厨房用电情况
+</h2>
+
+
+
+<div class="question">
+
+
+<label>
+11. 家庭厨房电器配置
+</label>
+
+
+<select id="kitchen">
+
+
+<option value="normal">
+
+
+普通厨房：
+
+电饭煲、微波炉
+
+
+</option>
+
+
+
+<option value="middle">
+
+
+中等厨房：
+
+电磁炉、空气炸锅、破壁机
+
+
+</option>
+
+
+
+<option value="high">
+
+
+高配置厨房：
+
+烤箱、洗碗机、蒸烤箱
+
+
+</option>
+
+
+
+</select>
+
+
+</div>
+
+
+
+
+
+
+
+<!-- ==========================
+娱乐办公
+========================== -->
+
+
+<h2>
+四、娱乐办公用电
+</h2>
+
+
+
+
+<div class="question">
+
+
+<label>
+12. 电视使用情况
+</label>
+
+
+<select id="tv">
+
+
+<option value="none">
+基本不用
+</option>
+
+
+<option value="normal">
+每天1-3小时
+</option>
+
+
+<option value="high">
+每天3小时以上
+</option>
+
+
+</select>
+
+
+</div>
+
+
+
+
+
+<div class="question">
+
+
+<label>
+13. 电脑设备情况
+</label>
+
+
+<select id="computer">
+
+
+<option value="none">
+无电脑
+</option>
+
+
+<option value="one">
+一台办公电脑
+</option>
+
+
+<option value="more">
+多台电脑或游戏设备
+</option>
+
+
+</select>
+
+
+</div>
+
+
+
+
+
+
+
+<!-- ==========================
+新能源汽车
+========================== -->
+
+
+<h2>
+五、新能源设备
+</h2>
+
+
+
+
+
+<div class="question">
+
+
+<label>
+14. 是否拥有新能源汽车
+</label>
+
+
+<select id="ev">
+
+
+<option value="none">
+没有新能源汽车
+</option>
+
+
+<option value="day">
+有，主要白天充电
+</option>
+
+
+<option value="night">
+有，主要晚上谷电充电
+</option>
+
+
+</select>
+
+
+</div>
+
+
+
+
+
+<div class="question">
+
+
+<label>
+15. 新能源汽车使用频率
+</label>
+
+
+<select id="evFrequency">
+
+
+<option value="low">
+每周少于3次
+</option>
+
+
+<option value="middle">
+每周3-5次
+</option>
+
+
+<option value="high">
+几乎每天
+</option>
+
+
+</select>
+
+
+</div>
+
+
+
+
+
+
+
+
+<!-- ==========================
+智能家居
+========================== -->
+
+
+<h2>
+六、智能家居情况
+</h2>
+
+
+
+
+<div class="question">
+
+
+<label>
+16. 家庭智能设备情况
+</label>
+
+
+<select id="smart">
+
+
+<option value="none">
+
+无智能设备
+
+</option>
+
+
+<option value="basic">
+
+智能音箱、摄像头等
+
+</option>
+
+
+<option value="control">
+
+智能插座、智能开关
+
+</option>
+
+
+<option value="all">
+
+全屋智能系统
+
+</option>
+
+
+</select>
+
+
+</div>
+
+
+
+
+
+
+
+
+<!-- ==========================
+用电习惯
+========================== -->
+
+
+<h2>
+七、家庭用电习惯
+</h2>
+
+
+
+
+<div class="question">
+
+
+<label>
+17. 晚上18点以后家庭用电情况
+</label>
+
+
+<select id="nightUse">
+
+
+<option value="low">
+
+基本不用电
+
+</option>
+
+
+<option value="normal">
+
+正常生活娱乐
+
+</option>
+
+
+<option value="high">
+
+娱乐较多，电视电脑较多
+
+</option>
+
+
+</select>
+
+
+</div>
+
+
+
+
+
+
+<div class="question">
+
+
+<label>
+18. 是否愿意调整用电时间
+</label>
+
+
+<select id="adjust">
+
+
+<option value="no">
+
+不方便调整
+
+</option>
+
+
+<option value="part">
+
+可以调整部分设备
+
+</option>
+
+
+<option value="yes">
+
+可以自动控制设备
+
+</option>
+
+
+</select>
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<!-- ==========================
+采暖情况
+========================== -->
+
+
+<h2>
+八、冬季采暖情况
+</h2>
+
+
+
+
+
+<div class="question">
+
+
+<label>
+19. 冬季主要取暖方式
+</label>
+
+
+<select id="heating">
+
+
+<option value="central">
+
+集中供暖
+
+</option>
+
+
+<option value="air">
+
+空调辅助取暖
+
+</option>
+
+
+<option value="electric">
+
+电采暖设备
+
+</option>
+
+
+</select>
+
+
+</div>
+
+
+
+
+
+
+
+<button type="button" onclick="calculatePower()">
+
+开始智能分析
+
+</button>
+
+
+</form>
+
+
+
+
+
+
+
+<!-- ==========================
+结果展示区域
+========================== -->
+
+
+<section id="result">
+
+
+<h2>
+智能分析结果
+</h2>
+
+
+<p>
+
+填写信息后，系统将自动生成：
+
+<br>
+
+①家庭耗电预测
+
+<br>
+
+②普通电费与峰谷电费对比
+
+<br>
+
+③是否适合办理峰谷电
+
+<br>
+
+④未来节能优化建议
+
+</p>
+
+
+</section>
+
+
+
+
+
+
+
+<script src="script.js"></script>
+
+
+
+</body>
+
+
+</html>

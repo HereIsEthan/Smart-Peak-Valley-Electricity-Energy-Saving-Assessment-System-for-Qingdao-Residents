@@ -1,0 +1,953 @@
+/* ==================================================
+
+青岛居民智慧峰谷电评估系统
+
+style.css
+
+第1部分：
+基础样式 + 页面布局
+
+================================================== */
+
+
+
+*{
+
+    margin:0;
+
+    padding:0;
+
+    box-sizing:border-box;
+
+}
+
+
+
+body{
+
+
+    font-family:
+
+    "Microsoft YaHei",
+    "PingFang SC",
+    Arial,
+    sans-serif;
+
+
+    background:
+
+    linear-gradient(
+        135deg,
+        #f7f0ff,
+        #ede1ff
+    );
+
+
+    color:#333;
+
+
+    min-height:100vh;
+
+
+}
+
+
+
+
+
+
+/* ==========================
+顶部区域
+========================== */
+
+
+header{
+
+
+    background:
+
+    linear-gradient(
+        135deg,
+        #6a11cb,
+        #8e2de2
+    );
+
+
+    color:white;
+
+
+    text-align:center;
+
+
+    padding:45px 20px;
+
+
+    box-shadow:
+
+    0 8px 25px rgba(106,17,203,.3);
+
+
+}
+
+
+
+header h1{
+
+
+    font-size:32px;
+
+
+    letter-spacing:2px;
+
+
+    margin-bottom:15px;
+
+
+}
+
+
+
+header p{
+
+
+    font-size:16px;
+
+
+    opacity:.95;
+
+
+}
+
+
+
+
+
+
+
+/* ==========================
+公共区域
+========================== */
+
+
+section,
+form{
+
+
+    width:92%;
+
+
+    max-width:1000px;
+
+
+    margin:25px auto;
+
+
+}
+
+
+
+
+
+.price-section,
+.notice,
+form,
+#result{
+
+
+    background:white;
+
+
+    border-radius:22px;
+
+
+    padding:35px;
+
+
+    box-shadow:
+
+    0 12px 30px rgba(100,50,180,.15);
+
+
+}
+
+
+
+
+
+
+
+h2{
+
+
+    color:#6a11cb;
+
+
+    margin-bottom:20px;
+
+
+    border-left:
+
+    6px solid #8e2de2;
+
+
+    padding-left:15px;
+
+
+}
+
+
+
+
+
+h3{
+
+
+    color:#7025d6;
+
+
+    margin:
+
+    25px 0 15px;
+
+
+}
+
+
+
+
+
+.tip{
+
+
+    background:#faf5ff;
+
+
+    padding:15px;
+
+
+    border-radius:12px;
+
+
+    line-height:1.8;
+
+
+    margin-bottom:20px;
+
+
+}
+
+
+
+
+
+
+
+
+
+/* ==========================
+价格表格
+========================== */
+
+
+
+table{
+
+
+    width:100%;
+
+
+    border-collapse:collapse;
+
+
+    margin:20px 0;
+
+
+    overflow:hidden;
+
+
+    border-radius:12px;
+
+
+}
+
+
+
+th{
+
+
+    background:
+
+    linear-gradient(
+        135deg,
+        #6a11cb,
+        #8e2de2
+    );
+
+
+    color:white;
+
+
+    padding:14px;
+
+
+    font-size:15px;
+
+
+}
+
+
+
+td{
+
+
+    padding:13px;
+
+
+    text-align:center;
+
+
+    border:
+
+    1px solid #e5d8ff;
+
+
+    line-height:1.6;
+
+
+}
+
+
+
+tr:nth-child(even){
+
+
+    background:#faf7ff;
+
+
+}
+
+
+
+
+
+/* ==========================
+说明区域
+========================== */
+
+
+.notice{
+
+
+    border-left:
+
+    6px solid #8e2de2;
+
+
+}
+
+
+
+.notice p{
+
+
+    line-height:1.8;
+
+
+    margin-bottom:12px;
+
+
+}
+
+
+
+
+
+
+
+/* ==========================
+问卷区域
+========================== */
+
+
+
+.question{
+
+
+    margin-bottom:25px;
+
+
+    padding:20px;
+
+
+    background:#faf8ff;
+
+
+    border-radius:16px;
+
+
+    border:
+
+    1px solid #eadcff;
+
+
+}
+
+
+
+.question label{
+
+
+    display:block;
+
+
+    font-size:17px;
+
+
+    font-weight:bold;
+
+
+    color:#444;
+
+
+    margin-bottom:12px;
+
+
+}
+
+
+
+
+
+select{
+
+
+    width:100%;
+
+
+    padding:15px;
+
+
+    border-radius:14px;
+
+
+    border:
+
+    1px solid #d7c4ff;
+
+
+    background:white;
+
+
+    font-size:16px;
+
+
+    color:#333;
+
+
+    cursor:pointer;
+
+
+}
+
+
+
+select:focus{
+
+
+    outline:none;
+
+
+    border-color:#6a11cb;
+
+
+    box-shadow:
+
+    0 0 10px rgba(106,17,203,.25);
+
+
+}
+
+
+
+
+
+
+/* ==========================
+按钮
+========================== */
+
+
+
+button{
+
+
+    width:100%;
+
+
+    margin-top:30px;
+
+
+    padding:18px;
+
+
+    border:none;
+
+
+    border-radius:18px;
+
+
+    background:
+
+    linear-gradient(
+        135deg,
+        #6a11cb,
+        #8e2de2
+    );
+
+
+    color:white;
+
+
+    font-size:20px;
+
+
+    font-weight:bold;
+
+
+    cursor:pointer;
+
+
+    transition:.3s;
+
+
+}
+
+
+
+
+button:hover{
+
+
+    transform:
+
+    translateY(-3px);
+
+
+    box-shadow:
+
+    0 10px 25px rgba(106,17,203,.35);
+
+
+}
+
+/* ==================================================
+
+style.css
+
+第2部分：
+结果展示 + 移动端适配
+
+================================================== */
+
+
+
+
+
+
+/* ==========================
+结果区域
+========================== */
+
+
+#result{
+
+
+    margin-bottom:50px;
+
+
+}
+
+
+
+
+#result h2{
+
+
+    margin-bottom:25px;
+
+
+}
+
+
+
+
+.result-card{
+
+
+    background:
+
+
+    linear-gradient(
+        135deg,
+        #faf5ff,
+        #ffffff
+    );
+
+
+    border-radius:18px;
+
+
+    padding:25px;
+
+
+    margin-top:20px;
+
+
+    border-left:
+
+
+    6px solid #8e2de2;
+
+
+    box-shadow:
+
+
+    0 6px 18px rgba(100,50,180,.12);
+
+
+}
+
+
+
+
+.result-card h3{
+
+
+    color:#6a11cb;
+
+
+    margin-bottom:15px;
+
+
+}
+
+
+
+
+
+.result-card p{
+
+
+    line-height:1.9;
+
+
+    font-size:16px;
+
+
+}
+
+
+
+
+
+/* ==========================
+重点数字
+========================== */
+
+
+.highlight{
+
+
+    color:#7b2ff7;
+
+
+    font-size:26px;
+
+
+    font-weight:bold;
+
+
+}
+
+
+
+
+
+.score{
+
+
+    display:inline-block;
+
+
+    color:#6a11cb;
+
+
+    font-size:32px;
+
+
+    font-weight:bold;
+
+
+    margin:10px 0;
+
+
+}
+
+
+
+
+
+
+
+/* ==========================
+节能建议
+========================== */
+
+
+.advice{
+
+
+    background:
+
+
+    linear-gradient(
+        135deg,
+        #f4ecff,
+        #ffffff
+    );
+
+
+    padding:20px;
+
+
+    border-radius:15px;
+
+
+}
+
+
+
+
+
+
+
+/* ==========================
+滚动优化
+适合手机查看价格表
+========================== */
+
+
+
+.price-section{
+
+
+    overflow-x:auto;
+
+
+}
+
+
+
+
+
+
+
+/* ==========================
+手机端适配
+========================== */
+
+
+
+@media(max-width:768px){
+
+
+
+    header{
+
+
+        padding:35px 15px;
+
+
+    }
+
+
+
+
+
+    header h1{
+
+
+        font-size:24px;
+
+
+    }
+
+
+
+
+
+    header p{
+
+
+        font-size:14px;
+
+
+    }
+
+
+
+
+
+
+    section,
+    form{
+
+
+        width:95%;
+
+
+        padding:20px;
+
+
+    }
+
+
+
+
+
+
+    table{
+
+
+        font-size:14px;
+
+
+        min-width:700px;
+
+
+    }
+
+
+
+
+
+    h2{
+
+
+        font-size:21px;
+
+
+    }
+
+
+
+
+
+
+    .question{
+
+
+        padding:15px;
+
+
+    }
+
+
+
+
+
+
+    .question label{
+
+
+        font-size:15px;
+
+
+    }
+
+
+
+
+
+    select{
+
+
+        font-size:15px;
+
+
+        padding:13px;
+
+
+    }
+
+
+
+
+
+
+    button{
+
+
+        font-size:18px;
+
+
+        padding:16px;
+
+
+    }
+
+
+
+
+    .highlight{
+
+
+        font-size:22px;
+
+
+    }
+
+
+
+
+}
+
+
+
+
+
+
+
+/* ==========================
+电脑大屏优化
+========================== */
+
+
+@media(min-width:1200px){
+
+
+
+    form{
+
+
+        padding:45px;
+
+
+    }
+
+
+
+    .question{
+
+
+        display:block;
+
+
+    }
+
+
+
+}
+
+
+
